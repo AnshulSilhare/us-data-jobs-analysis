@@ -889,7 +889,7 @@ For recruiters and hiring managers, this repository shows:
 - ✅ **Business thinking** (ROI analysis, career strategy)
 - ✅ **Communication skills** (insights, not just numbers)
 
-**This isn't just a tutorial I followed. This is original research I designed, executed, and documented from scratch.**
+**How this was built:** the dataset and the five-notebook analysis structure come from Luke Barousse's *Python for Data Analytics* course. I worked through that framework, then added my own operations & supply chain lens (Insight 15), career-strategy interpretation and documentation.
 
 ---
 
@@ -902,6 +902,7 @@ For recruiters and hiring managers, this repository shows:
 - The need to make data-driven career decisions instead of relying on anecdotal advice
 
 **Learning Resources:**
+- [Luke Barousse's Python for Data Analytics course](https://www.lukebarousse.com/) (project framework and dataset)
 - [pandas documentation](https://pandas.pydata.org/docs/)
 - [matplotlib tutorials](https://matplotlib.org/stable/tutorials/index.html)
 - [Python Data Science Handbook by Jake VanderPlas](https://jakevdp.github.io/PythonDataScienceHandbook/)
